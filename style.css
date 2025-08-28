@@ -1,0 +1,15 @@
+.buy-now-button{
+background-image: linear-gradient(red 50%,orange 100%);
+color: whitesmoke;
+padding: 10px 10px;
+border-radius: 10px;
+}
+.container{
+    margin-bottom: 70px;
+}
+.carousel-item h1{
+color: brown;
+}
+.carousel-item p{
+    color: gray;
+}
